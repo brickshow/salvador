@@ -23,8 +23,8 @@ const testimonials = [
 
 export default function Testimonials() {
   return (
-    <section className="relative w-full py-20 px-6 border-t border-border">
-      <div className="max-w-6xl mx-auto">
+    <section className="relative w-full min-h-screen flex items-center justify-center py-20 border-t border-border">
+      <div className="w-full px-4 md:px-6">
         <div className="mb-16">
           <span className="text-xs tracking-widest text-accent uppercase">Client Feedback</span>
           <h2 className="text-4xl md:text-5xl font-bold text-foreground leading-tight mt-3">

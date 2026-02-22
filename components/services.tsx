@@ -35,9 +35,9 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="services" className="relative w-full py-20 px-6 border-t border-border">
-      <div className="max-w-6xl mx-auto">
-        <div className="mb-16">
+    <section id="services" className="relative w-full min-h-screen flex items-center justify-center py-20 border-t border-border">
+      <div className="w-full px-4 md:px-6">
+        <div className="mb-16 animate-enter-up">
           <span className="text-xs tracking-widest text-accent uppercase">What I Offer</span>
           <h2 className="text-4xl md:text-5xl font-bold text-foreground leading-tight mt-3">
             Comprehensive Design Services
@@ -48,7 +48,7 @@ export default function Services() {
           {services.map((service, index) => (
             <div 
               key={index}
-              className="group bg-card border border-border rounded-lg p-8 hover:border-accent/50 transition hover:bg-card/80 cursor-pointer"
+              className="group bg-card border border-border rounded-lg p-8 hover:border-accent/50 transition hover:bg-card/80 cursor-pointer animate-enter-up hover-lift"
             >
               <div className="text-3xl mb-4 text-accent group-hover:scale-110 transition">
                 {service.icon}

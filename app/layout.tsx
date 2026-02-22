@@ -7,8 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Premium Graphic Design Studio',
-  description: 'Award-winning graphic designer creating stunning visual identities, brand systems, and premium design solutions for creative brands.',
+  title: 'Salvador Eduardo Ramos | Graphic Designer',
+  description: 'Portfolio of Salvador Eduardo Ramos, Graphic Designer specializing in social media design, branding, and marketing visuals.',
   generator: 'v0.app',
   icons: {
     icon: [
