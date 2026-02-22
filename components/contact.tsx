@@ -52,7 +52,7 @@ export default function Contact() {
           </a>
 
           <a
-            href="https://behance.net/gallery/226665773/Portfolio-2026"
+            href="https://www.behance.net/gallery/244395141/Portfolio-2026"
             target="_blank"
             rel="noreferrer"
             className="group bg-card border border-border rounded-lg p-6 hover:border-accent/60 transition animate-enter-up hover-lift"

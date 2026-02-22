@@ -47,7 +47,7 @@ export default function About() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background/70 via-transparent to-transparent" />
               <div className="absolute bottom-6 left-6">
-                <p className="text-xs tracking-[0.2em] text-accent uppercase">Salvador Ramos</p>
+                <p className="text-xs tracking-[0.2em] text-accent uppercase">Salvador Eduardo Ramos</p>
                 <p className="text-sm text-foreground/90 mt-2">Concept, craft, and visual storytelling.</p>
               </div>
             </div>

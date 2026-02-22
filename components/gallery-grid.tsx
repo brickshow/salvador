@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Image from 'next/image'
 import type { PortfolioProject } from '@/lib/portfolio-projects'
 
@@ -14,6 +14,21 @@ export default function GalleryGrid({
   columns = 'grid-cols-2 md:grid-cols-3 lg:grid-cols-4',
 }: GalleryGridProps) {
   const [activeProject, setActiveProject] = useState<PortfolioProject | null>(null)
+
+  useEffect(() => {
+    if (!activeProject) return
+    const originalOverflow = document.body.style.overflow
+    const originalPaddingRight = document.body.style.paddingRight
+    const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth
+    document.body.style.overflow = 'hidden'
+    if (scrollbarWidth > 0) {
+      document.body.style.paddingRight = `${scrollbarWidth}px`
+    }
+    return () => {
+      document.body.style.overflow = originalOverflow
+      document.body.style.paddingRight = originalPaddingRight
+    }
+  }, [activeProject])
 
   return (
     <>
@@ -44,14 +59,14 @@ export default function GalleryGrid({
 
       {activeProject && (
         <div
-          className="fixed inset-0 z-[100] bg-background/90 backdrop-blur-sm p-4 md:p-8 animate-enter-up"
+          className="fixed inset-0 z-[100] bg-black/70 p-4 md:p-8 flex items-center justify-center"
           onClick={() => setActiveProject(null)}
         >
           <div
-            className="mx-auto h-full max-w-6xl rounded-xl border border-border bg-card overflow-hidden grid grid-cols-1 lg:grid-cols-5"
+            className="mx-auto w-full max-w-6xl max-h-[90vh] rounded-xl border border-border/60 bg-card shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-5"
             onClick={(event) => event.stopPropagation()}
           >
-            <div className="relative lg:col-span-3 min-h-[300px]">
+            <div className="relative lg:col-span-3 min-h-[240px]">
               <Image
                 src={activeProject.image}
                 alt={activeProject.title}
@@ -59,7 +74,7 @@ export default function GalleryGrid({
                 className="object-contain bg-black/40"
               />
             </div>
-            <div className="lg:col-span-2 p-6 md:p-8 flex flex-col">
+            <div className="lg:col-span-2 p-6 md:p-8 flex flex-col overflow-y-auto">
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <p className="text-xs tracking-[0.16em] uppercase text-accent">{activeProject.category}</p>

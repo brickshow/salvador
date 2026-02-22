@@ -7,7 +7,7 @@ export default function Header() {
     <header className="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-border animate-enter-down">
       <nav className="w-full px-4 md:px-6 py-4 flex justify-between items-center">
         <Link href="/" className="text-xl font-bold text-foreground tracking-tight">
-          Salvador Ramos
+          Salvador Eduardo Ramos
         </Link>
         <ul className="hidden md:flex gap-8 items-center">
           <li><Link href="/#hero" className="text-sm text-muted-foreground hover:text-foreground transition">Home</Link></li>
