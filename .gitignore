@@ -10,5 +10,5 @@ node_modules/
 .DS_Store
 
 # Local/source asset dumps (not for git)
-images/
+/images/
 tmp_download/
